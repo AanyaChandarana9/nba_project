@@ -1,36 +1,27 @@
-# NBA pathways study: data and code
+# NBA pathway comparison — audited Spring 2027 revision
+This is a frozen, reproducible supplement for the revised manuscript, not a new upstream data scrape. The 2025–26 season cutoff is unchanged. The original November CSV snapshots are preserved as *_original.csv. No-debut records are explicitly represented in the cohort ledger, not silently inferred from missing rows.
 
-Data and code for the numbers and figures in "Pathway vs. Performance."
-
-| File | What it is |
-| --- | --- |
-| draft_table.csv | Final dataset, one row per player (37 prep-to-pro, 273 one-and-done) |
-| player_seasons.csv | One row per player-season, used for the five-season window |
-| hs_draftees.csv | High school draftees, 1995-2005 (source: Wikipedia, "NBA high school draftees") |
-| freshman_tags.csv | One-and-done draftees, 1993-2025, with the source page for each year |
-| build_dataset_bbref.py | Builds the two data files from Basketball-Reference tables |
-| run_analysis.py | Tables 1 and 2, the career-length analysis and Figures 1-3 (results.json) |
-| revision_analysis.py | Title teams, cluster bootstrap, Holm correction, and Table 3 counting draftees who never played (revision_results.json) |
-| extras.py | Fisher tests, Wilson and Newcombe intervals, and the five-season title checks (extras_results.json) |
-| make_figure4.py | Figure 4 |
-| make_tables.py | Formats Tables 1-3 (tables.md) |
-| audit_supplement | Separate cross-check: eligibility and playoff-roster records, with their own analysis and tests |
-
-To reproduce the paper's numbers from the supplied data files:
-
+## Reproduce
+Python 3.10+; create a virtual environment; `pip install -r requirements.txt`. Run:
 ```
-python3 run_analysis.py draft_table.csv player_seasons.csv results
-python3 revision_analysis.py . revision_results.json
-python3 extras.py . revision_results.json extras_results.json
-python3 make_figure4.py . results/fig4_five_season_window.png
-python3 make_tables.py results/results.json revision_results.json extras_results.json > tables.md
+python audit_inputs.py
+python revise.py
+python test_audit.py
 ```
+The first script reconstructs the audited inputs and source ledgers from frozen evidence, adding Dion Glover's season records and checking every supplied career total. The second runs the analysis (10,000 draws, seed 202703); the third verifies the window-level calculations and independently checks binary intervals and tests by numerical score-test inversion and hypergeometric enumeration. The results JSON is the manuscript's numerical source. The generated `analysis_*.csv` contain player-level outcomes. The cohort ledger records eligibility decisions and both source and matched picks. November raw-tag cases deliberately reproduce the earlier regular-season-team proxy.
 
-Requires Python 3 with pandas, numpy, scipy, matplotlib and lifelines.
+## Sources and scope
+- `college_eligibility_audit.csv`: all 280 college candidates, exactly one college season with game appearances required. Sports Reference individual season histories plus official college/team sources for exceptions. The independent CollegeHoopedia roster is in `hoopedia_candidate_keys.json`; cross-checking source lists improves coverage but does not prove completeness.
+- `high_school_eligibility_audit.csv`: 39 high-school candidates matched to MaxPreps' historical list. `no_appearance_audit.csv`: four individually verified non-debut records. Three eligible for the first-five-season analysis.
+- `championship_playoff_rosters.csv`: positive playoff games from RealGM championship-team totals, all 33 champions (NBA history: https://www.nba.com/news/history-nba-champions). `championship_playoff_credits.csv`: matched candidate appearances. `championship_proxy_only.csv`: eight regular-season proxy credits without playoff games. Playoff appearance is not synonymous with receiving a ring.
+- `regular_season_spot_checks.csv`: 48 independent season checks, all games/points agree; three one-minute differences retained as snapshot rounding differences. Glover's data were manually added from https://www.basketball-reference.com/players/g/glovedi01.html and https://www.landofbasketball.com/nba_players_stats/dion_glover_tot.htm (RealGM gives one fewer minute in 2002–03). The snapshot has not been rebuilt independently for every season.
+- `college_evidence_combined.json`, `playoff_rosters*.jsonl`, `nba_spot_records.json`: frozen extracted evidence; source URLs and observed values, not full third-party pages.
+- 2011 discrepancy: independent roster identified six actual playing freshman draftees; enrolled but nonplaying Enes Kanter (https://ukathletics.com/news/2011/06/22/56d868aee4b0dd14b0f2383d-131468204629189988/) is a plausible reason another count lists seven. This is not proof of the other source's counting definition.
 
-results.json also contains an earlier five-season comparison limited to players who appeared in the NBA (37 vs. 203). The paper's Table 3 uses all draftees (39 vs. 204) and comes from revision_analysis.py and extras.py.
+## Interpretation / submission
+Results are descriptive, conditional on being drafted. Championship component ranges are sensitivity analyses, not calibrated confidence intervals. The main family is three outcomes defined during revision; Holm-adjusted p-values are reported. Do not claim equivalence. Author and independent mentor must review the evidence, reproducibility, and final wording before public release. Once Aanya approves, upload this archive or its source files to her GitHub repository (preserve old version; tag a new release) and update the manuscript data-availability reference to the exact public commit/release URL. Do not claim that publication has occurred before it has.
 
-## Notes on the data
+## Combined revision additions
+The combined manuscript preserves broader narrative, descriptive historical outcomes, and three figures, but leaves the survival analysis out pending a separately defined exit/censoring rule. The analysis additionally reports the broad pre-rule period 1993–2005 and keeps the exact overlapping period 1995–2005 distinct. It adds descriptive dispersion, average start share and Wilson intervals for the five-season milestones plot. All new comparisons are exploratory. Run `python figures.py` after `revise.py` to recreate the three figure PNGs. The 2017 Kevon Looney proxy credit is excluded under the actual-playoff-participation definition. The Golden State Warriors 2022–23 media guide confirms his 2017 postseason absence (p. 83): https://cdn.nba.com/teams/uploads/sites/1610612744/2022/10/Golden_State_Warriors_2022_23_Media_Guide.pdf#page=84.
 
-- Eligibility: Jackson, Ledo, Sharpe, Hunter and Walker were removed from the one-and-done list, and Glover was added.
-- Championship credit: a player is credited only if he appeared in a playoff game for the champion. build_dataset_bbref.py credits a player's last regular-season team, so eight credits were then removed by hand from the final data files (Glover 2005, D. Wright 2006, Curry 2012, Looney 2017, Richardson 2019, Bradley 2020, K. Antetokounmpo 2020, Davison 2024). Rebuilding from scratch restores those eight credits, so use draft_table.csv and player_seasons.csv as supplied.
+The new response letter uses the final corrected figures. The earlier GitHub reference is not a claim that this combined supplement has been published. Before submission, Aanya must review the analysis and work with her mentor to approve the methodology and actual AI-use disclosure. The supplementary data and source audits are frozen through the stated season cutoff.
