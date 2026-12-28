@@ -32,21 +32,21 @@ T2
 T3
 | Measure (first five seasons) | Players compared | Prep-to-pro | One-and-done | Difference | 95% CI |
 | --- | --- | --- | --- | --- | --- |
-| Games played | Drafted 1993–2021 (37 vs. 203) | 266 | 242 | 23 | −17 to 59 |
+| Games played | Drafted 1993–2021 (39 vs. 204) | 252 | 241 | 11 | −32 to 51 |
 | Minutes per game | Drafted 1993–2021 (37 vs. 203) | 22.4 | 22.3 | 0.1 | −3.0 to 3.2 |
-| Points per game | Drafted 1993–2021 (37 vs. 203) | 9.8 | 10.4 | −0.6 | −2.5 to 1.5 |
-| Points scored | Drafted 1993–2021 (37 vs. 203) | 3,046 | 2,932 | 114 | −685 to 959 |
-| Played in season 5 | Drafted 1993–2021 (37 vs. 203) | 89% | 76% | 13 pts * | 1 to 24 |
-| Made 1+ All-Star team | Drafted 1993–2021 (37 vs. 203) | 16% | 17% | −1 pt | −13 to 13 |
-| Won 1+ championship | Drafted 1993–2021 (37 vs. 203) | 8% | 5% | 3 pts | −5 to 14 |
-| Games played | Same era, 1993–2005 (37 vs. 26) | 266 | 266 | 0 | −53 to 54 |
-| Minutes per game | Same era, 1993–2005 (37 vs. 26) | 22.4 | 23.3 | −0.9 | −5.5 to 3.6 |
+| Points per game | Drafted 1993–2021 (37 vs. 203) | 9.8 | 10.4 | −0.6 | −2.6 to 1.6 |
+| Points scored | Drafted 1993–2021 (39 vs. 204) | 2,890 | 2,918 | −28 | −820 to 813 |
+| Played in season 5 | Drafted 1993–2021 (39 vs. 204) | 84.6% | 75.5% | 9.1 pts | −4.2 to 20.9 |
+| Made 1+ All-Star team | Drafted 1993–2021 (39 vs. 204) | 15% | 17% | −1 pt | −13 to 12 |
+| Won 1+ championship | Drafted 1993–2021 (39 vs. 204) | 8% | 5% | 3 pts | −5 to 13 |
+| Games played | Same era, 1993–2005 (39 vs. 26) | 252 | 266 | −14 | −68 to 42 |
+| Minutes per game | Same era, 1993–2005 (37 vs. 26) | 22.4 | 23.3 | −0.9 | −5.5 to 3.7 |
 | Points per game | Same era, 1993–2005 (37 vs. 26) | 9.8 | 10.5 | −0.7 | −3.7 to 2.2 |
-| Points scored | Same era, 1993–2005 (37 vs. 26) | 3,046 | 3,255 | −209 | −1,425 to 1,025 |
-| Played in season 5 | Same era, 1993–2005 (37 vs. 26) | 89% | 85% | 5 pts | −12 to 22 |
-| Made 1+ All-Star team | Same era, 1993–2005 (37 vs. 26) | 16% | 12% | 5 pts | −12 to 22 |
-| Won 1+ championship | Same era, 1993–2005 (37 vs. 26) | 8% | 4% | 4 pts | −8 to 16 |
-| Played in season 5 | Lottery picks (17 vs. 110) | 100% | 94% | 6 pts * | 3 to 11 |
-| Made 1+ All-Star team | Lottery picks (17 vs. 110) | 35% | 27% | 8 pts | −16 to 32 |
-| Points per game | Lottery picks (17 vs. 110) | 11.9 | 13.5 | −1.7 | −4.8 to 1.7 |
+| Points scored | Same era, 1993–2005 (39 vs. 26) | 2,890 | 3,255 | −365 | −1,611 to 820 |
+| Played in season 5 | Same era, 1993–2005 (39 vs. 26) | 84.6% | 84.6% | 0.0 pts | −17.9 to 17.9 |
+| Made 1+ All-Star team | Same era, 1993–2005 (39 vs. 26) | 15% | 12% | 4 pts | −13 to 21 |
+| Won 1+ championship | Same era, 1993–2005 (39 vs. 26) | 8% | 4% | 4 pts | −8 to 15 |
+| Played in season 5 | Lottery picks (17 vs. 110) | 100% (17/17) | 94% (103/110) | 6 pts | Not estimable by bootstrap; Fisher p = 0.59; Newcombe −12 to 13 |
+| Made 1+ All-Star team | Lottery picks (17 vs. 110) | 35% | 27% | 8 pts | −16 to 33 |
+| Points per game | Lottery picks (17 vs. 110) | 11.9 | 13.5 | −1.7 | −4.9 to 1.7 |
 
