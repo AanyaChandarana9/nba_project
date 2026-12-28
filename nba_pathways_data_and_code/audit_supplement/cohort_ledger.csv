@@ -1,0 +1,320 @@
+path,year,source_pick,nba_pick,source_name,nba_name,id,school,status,reason
+hs,1995,5,5,Kevin Garnett,Kevin Garnett,garneke01,Farragut Career Academy,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,1996,13,13,Kobe Bryant,Kobe Bryant,bryanko01,Lower Merion High School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,1996,17,17,Jermaine O'Neal,Jermaine O'Neal,onealje01,Eau Claire High School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,1997,9,9,Tracy McGrady,Tracy McGrady,mcgratr01,Mount Zion Christian Academy,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,1998,25,25,Al Harrington,Al Harrington,harrial01,St. Patrick High School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,1998,32,32,Rashard Lewis,Rashard Lewis,lewisra02,Alief Elsik High School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,1998,40,40,Korleone Young,Korleone Young,youngko01,Hargrave Military Academy,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,1999,5,5,Jonathan Bender,Jonathan Bender,bendejo01,Picayune Memorial High School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,1999,29,29,Leon Smith,Leon Smith,smithle01,Martin Luther King High School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2000,3,3,Darius Miles,Darius Miles,milesda01,East St. Louis High School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2000,23,23,DeShawn Stevenson,DeShawn Stevenson,stevede01,Washington Union High School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2001,1,1,Kwame Brown,Kwame Brown,brownkw01,Glynn Academy,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2001,2,2,Tyson Chandler,Tyson Chandler,chandty01,Dominguez High School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2001,4,4,Eddy Curry,Eddy Curry,curryed01,Thornwood High School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2001,8,8,DeSagana Diop,DeSagana Diop,diopde01,Oak Hill Academy,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2001,46,46,Ousmane Cisse,Ousmane Cisse,no_2001_46,St. Jude High School,retained_no_appearance,No NBA regular-season appearance by cutoff; independently checked
+hs,2002,9,9,Amar'e Stoudemire,Amar'e Stoudemire,stoudam01,Cypress Creek High School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2003,1,1,LeBron James,LeBron James,jamesle01,St. Vincent-St. Mary High School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2003,23,23,Travis Outlaw,Travis Outlaw,outlatr01,Starkville High School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2003,26,26,Ndudi Ebi,Ndudi Ebi,ebind01,Westbury Christian School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2003,27,27,Kendrick Perkins,Kendrick Perkins,perkike01,Clifton J. Ozen High School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2003,48,48,James Lang,James Lang,langja01,Central Park Christian High School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2004,1,1,Dwight Howard,Dwight Howard,howardw01,Southwest Atlanta Christian Academy,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2004,4,4,Shaun Livingston,Shaun Livingston,livinsh01,Peoria High School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2004,12,12,Robert Swift,Robert Swift,swiftro01,Bakersfield High School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2004,13,13,Sebastian Telfair,Sebastian Telfair,telfase01,Abraham Lincoln High School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2004,15,15,Al Jefferson,Al Jefferson,jeffeal01,Prentiss High School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2004,17,17,Josh Smith,Josh Smith,smithjo03,Oak Hill Academy,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2004,18,18,J. R. Smith,J.R. Smith,smithjr01,Saint Benedict's Preparatory School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2004,19,19,Dorell Wright,Dorell Wright,wrighdo01,South Kent Preparatory School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2005,6,6,Martell Webster,Martell Webster,webstma02,Seattle Preparatory School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2005,10,10,Andrew Bynum,Andrew Bynum,bynuman01,St. Joseph High School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2005,18,18,Gerald Green,Gerald Green,greenge01,Gulf Shores Academy,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2005,34,34,C. J. Miles,C.J. Miles,milescj01,Skyline High School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2005,35,35,Ricky Sanchez,Ricky Sánchez,no_2005_35,IMG Academy,retained_no_appearance,No NBA regular-season appearance by cutoff; independently checked
+hs,2005,40,40,Monta Ellis,Monta Ellis,ellismo01,Lanier High School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2005,45,45,Louis Williams,Lou Williams,willilo02,South Gwinnett High School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2005,49,49,Andray Blatche,Andray Blatche,blatcan01,South Kent Preparatory School,retained_verified,Verified against independent eligibility record; see audit CSVs
+hs,2005,56,56,Amir Johnson,Amir Johnson,johnsam01,Westchester High School,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,1993,2,2,Shawn Bradley,Shawn Bradley,bradlsh01,BYU,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,1994,37,37,Dontonio Wingfield,Dontonio Wingfield,wingfdo01,Cincinnati,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,1996,3,3,Shareef Abdur-Rahim,Shareef Abdur-Rahim,abdursh01,California,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,1996,4,4,Stephon Marbury,Stephon Marbury,marbust01,Georgia Tech,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,1997,7,7,Tim Thomas,Tim Thomas,thomati01,Villanova,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,1997,42,43,Stephen Jackson,Stephen Jackson,jacksst02,Butler CC,excluded,"No college games; raw tag pick 42, NBA pick 43"
+fr,1998,8,8,Larry Hughes,Larry Hughes,hughela01,Saint Louis,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,1998,21,21,Ricky Davis,Ricky Davis,davisri01,Iowa,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,1999,13,13,Corey Maggette,Corey Maggette,maggeco01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,1999,20,20,Dion Glover,Dion Glover,glovedi01,Georgia Tech,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2000,6,6,DerMarr Johnson,DerMarr Johnson,johnsde03,Cincinnati,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2000,8,8,Jamal Crawford,Jamal Crawford,crawfja01,Michigan,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2000,22,22,Donnell Harvey,Donnell Harvey,harvedo01,Florida,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2001,7,7,Eddie Griffin,Eddie Griffin,griffed01,Seton Hall,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2001,9,9,Rodney White,Rodney White,whitero02,Charlotte,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2001,15,15,Steven Hunter,Steven Hunter,huntest01,DePaul,excluded,Played two college seasons (1999–00 and 2000–01)
+fr,2001,19,19,Zach Randolph,Zach Randolph,randoza01,Michigan State,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2001,25,25,Gerald Wallace,Gerald Wallace,wallage01,Alabama,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2001,32,32,Omar Cook,Omar Cook,cookom01,St. John's,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2001,51,51,Alton Ford,Alton Ford,fordal02,Houston,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2002,6,6,Dajuan Wagner,Dajuan Wagner,wagneda02,Memphis,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2002,47,47,Jamal Sampson,Jamal Sampson,sampsja01,California,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2003,3,3,Carmelo Anthony,Carmelo Anthony,anthoca01,Syracuse,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2003,4,4,Chris Bosh,Chris Bosh,boshch01,Georgia Tech,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2004,7,7,Luol Deng,Luol Deng,denglu01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2004,14,14,Kris Humphries,Kris Humphries,humphkr01,Minnesota,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2004,43,43,Trevor Ariza,Trevor Ariza,arizatr01,UCLA,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2005,2,2,Marvin Williams,Marvin Williams,willima02,North Carolina,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2006,4,4,Tyrus Thomas,Tyrus Thomas,thomaty01,LSU,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2006,17,17,Shawne Williams,Shawne Williams,willish03,Memphis,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2007,1,1,Greg Oden,Greg Oden,odengr01,Ohio State,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2007,2,2,Kevin Durant,Kevin Durant,duranke01,Texas,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2007,4,4,Mike Conley,Mike Conley,conlemi01,Ohio State,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2007,8,8,Brandan Wright,Brandan Wright,wrighbr03,North Carolina,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2007,10,10,Spencer Hawes,Spencer Hawes,hawessp01,Washington,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2007,12,12,Thaddeus Young,Thaddeus Young,youngth01,Georgia Tech,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2007,19,19,Javaris Crittenton,Javaris Crittenton,crittja01,Georgia Tech,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2007,21,21,Daequan Cook,Daequan Cook,cookda02,Ohio State,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2008,1,1,Derrick Rose,Derrick Rose,rosede01,Memphis,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2008,2,2,Michael Beasley,Michael Beasley,beaslmi01,Kansas State,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2008,3,3,O. J. Mayo,O.J. Mayo,mayooj01,USC,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2008,5,5,Kevin Love,Kevin Love,loveke01,UCLA,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2008,7,7,Eric Gordon,Eric Gordon,gordoer01,Indiana,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2008,11,11,Jerryd Bayless,Jerryd Bayless,bayleje01,Arizona,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2008,14,14,Anthony Randolph,Anthony Randolph,randoan01,LSU,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2008,19,19,JJ Hickson,J.J. Hickson,hicksjj01,NC State,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2008,23,23,Kosta Koufos,Kosta Koufos,koufoko01,Ohio State,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2008,28,28,Donté Greene,Donté Greene,greendo01,Syracuse,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2008,35,35,DeAndre Jordan,DeAndre Jordan,jordade01,Texas A&M,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2008,47,47,Bill Walker,Henry Walker,walkebi01,Kansas State,excluded,Played two college seasons (2006–07 and 2007–08)
+fr,2009,4,4,Tyreke Evans,Tyreke Evans,evansty01,Memphis,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2009,9,9,DeMar DeRozan,DeMar DeRozan,derozde01,USC,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2009,17,17,Jrue Holiday,Jrue Holiday,holidjr01,UCLA,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2009,24,24,Byron Mullens,Byron Mullens,mulleby01,Ohio State,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2010,1,1,John Wall,John Wall,walljo01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2010,3,3,Derrick Favors,Derrick Favors,favorde01,Georgia Tech,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2010,5,5,DeMarcus Cousins,DeMarcus Cousins,couside01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2010,12,12,Xavier Henry,Xavier Henry,henryxa01,Kansas,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2010,18,18,Eric Bledsoe,Eric Bledsoe,bledser01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2010,19,19,Avery Bradley,Avery Bradley,bradlav01,Texas,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2010,29,29,Daniel Orton,Daniel Orton,ortonda01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2010,33,33,Hassan Whiteside,Hassan Whiteside,whiteha01,Marshall,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2010,40,40,Lance Stephenson,Lance Stephenson,stephla01,Cincinnati,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2010,47,47,Tiny Gallon,Tiny Gallon,no_2010_47,Oklahoma,retained_no_appearance,No NBA regular-season appearance by cutoff; independently checked
+fr,2011,1,1,Kyrie Irving,Kyrie Irving,irvinky01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2011,4,4,Tristan Thompson,Tristan Thompson,thomptr01,Texas,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2011,8,8,Brandon Knight,Brandon Knight,knighbr03,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2011,19,19,Tobias Harris,Tobias Harris,harrito02,Tennessee,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2011,29,29,Cory Joseph,Cory Joseph,josepco01,Texas,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2011,49,49,Josh Selby,Josh Selby,selbyjo01,Kansas,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2012,1,1,Anthony Davis,Anthony Davis,davisan02,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2012,2,2,Michael Kidd-Gilchrist,Michael Kidd-Gilchrist,kiddgmi01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2012,3,3,Bradley Beal,Bradley Beal,bealbr01,Florida,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2012,9,9,Andre Drummond,Andre Drummond,drumman01,Connecticut,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2012,10,10,Austin Rivers,Austin Rivers,riverau01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2012,15,15,Maurice Harkless,Maurice Harkless,harklma01,St. John's,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2012,25,25,Tony Wroten,Tony Wroten,wroteto01,Washington,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2012,29,29,Marquis Teague,Marquis Teague,teaguma01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2012,38,38,Quincy Miller,Quincy Miller,millequ01,Baylor,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2013,1,1,Anthony Bennett,Anthony Bennett,bennean01,UNLV,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2013,6,6,Nerlens Noel,Nerlens Noel,noelne01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2013,7,7,Ben McLemore,Ben McLemore,mclembe01,Kansas,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2013,12,12,Steven Adams,Steven Adams,adamsst01,Pittsburgh,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2013,14,14,Shabazz Muhammad,Shabazz Muhammad,muhamsh01,UCLA,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2013,29,29,Archie Goodwin,Archie Goodwin,goodwar01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2013,40,40,Grant Jerrett,Grant Jerrett,jerregr01,Arizona,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2013,43,43,Ricky Ledo,Ricky Ledo,ledori01,Providence,excluded,No college games
+fr,2014,1,1,Andrew Wiggins,Andrew Wiggins,wiggian01,Kansas,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2014,2,2,Jabari Parker,Jabari Parker,parkeja01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2014,3,3,Joel Embiid,Joel Embiid,embiijo01,Kansas,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2014,4,4,Aaron Gordon,Aaron Gordon,gordoaa01,Arizona,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2014,7,7,Julius Randle,Julius Randle,randlju01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2014,9,9,Noah Vonleh,Noah Vonleh,vonleno01,Indiana,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2014,13,13,Zach LaVine,Zach LaVine,lavinza01,UCLA,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2014,17,17,James Young,James Young,youngja01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2014,18,18,Tyler Ennis,Tyler Ennis,ennisty01,Syracuse,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2015,1,1,Karl-Anthony Towns,Karl-Anthony Towns,townska01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2015,2,2,D'Angelo Russell,D'Angelo Russell,russeda01,Ohio State,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2015,3,3,Jahlil Okafor,Jahlil Okafor,okafoja01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2015,8,8,Stanley Johnson,Stanley Johnson,johnsst04,Arizona,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2015,10,10,Justise Winslow,Justise Winslow,winslju01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2015,11,11,Myles Turner,Myles Turner,turnemy01,Texas,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2015,12,12,Trey Lyles,Trey Lyles,lylestr01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2015,13,13,Devin Booker,Devin Booker,bookede01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2015,15,15,Kelly Oubre Jr.,Kelly Oubre Jr.,oubreke01,Kansas,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2015,17,17,Rashad Vaughn,Rashad Vaughn,vaughra01,UNLV,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2015,24,24,Tyus Jones,Tyus Jones,jonesty01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2015,29,29,Chris McCullough,Chris McCullough,mcculch01,Syracuse,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2015,30,30,Kevon Looney,Kevon Looney,looneke01,UCLA,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2016,1,1,Ben Simmons,Ben Simmons,simmobe01,LSU,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2016,2,2,Brandon Ingram,Brandon Ingram,ingrabr01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2016,3,3,Jaylen Brown,Jaylen Brown,brownja02,California,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2016,7,7,Jamal Murray,Jamal Murray,murraja01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2016,8,8,Marquese Chriss,Marquese Chriss,chrisma01,Washington,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2016,18,18,Henry Ellenson,Henry Ellenson,ellenhe01,Marquette,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2016,19,19,Malik Beasley,Malik Beasley,beaslma01,Florida State,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2016,22,22,Malachi Richardson,Malachi Richardson,richama01,Syracuse,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2016,28,28,Skal Labissière,Skal Labissière,labissk01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2016,29,29,Dejounte Murray,Dejounte Murray,murrade01,Washington,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2016,31,31,Deyonta Davis,Deyonta Davis,davisde01,Michigan State,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2016,33,33,Cheick Diallo,Cheick Diallo,diallch01,Kansas,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2016,40,40,Diamond Stone,Diamond Stone,stonedi01,Maryland,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2016,41,41,Stephen Zimmerman,Stephen Zimmerman,zimmest01,UNLV,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2017,1,1,Markelle Fultz,Markelle Fultz,fultzma01,Washington,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2017,2,2,Lonzo Ball,Lonzo Ball,balllo01,UCLA,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2017,3,3,Jayson Tatum,Jayson Tatum,tatumja01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2017,4,4,Josh Jackson,Josh Jackson,jacksjo02,Kansas,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2017,5,5,De'Aaron Fox,De'Aaron Fox,foxde01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2017,6,6,Jonathan Isaac,Jonathan Isaac,isaacjo01,Florida State,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2017,7,7,Lauri Markkanen,Lauri Markkanen,markkla01,Arizona,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2017,9,9,Dennis Smith Jr.,Dennis Smith Jr.,smithde03,NC State,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2017,10,10,Zach Collins,Zach Collins,colliza01,Gonzaga,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2017,11,11,Malik Monk,Malik Monk,monkma01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2017,14,14,Bam Adebayo,Bam Adebayo,adebaba01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2017,16,16,Justin Patton,Justin Patton,pattoju01,Creighton,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2017,18,18,T. J. Leaf,T.J. Leaf,leaftj01,UCLA,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2017,20,20,Harry Giles III,Harry Giles,gilesha01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2017,22,22,Jarrett Allen,Jarrett Allen,allenja01,Texas,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2017,28,28,Tony Bradley,Tony Bradley,bradlto01,North Carolina,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2017,31,31,Frank Jackson,Frank Jackson,jacksfr01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2017,47,47,Ike Anigbogu,Ike Anigbogu,anigbik01,UCLA,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2018,1,1,Deandre Ayton,Deandre Ayton,aytonde01,Arizona,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2018,2,2,Marvin Bagley III,Marvin Bagley III,baglema01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2018,4,4,Jaren Jackson Jr.,Jaren Jackson Jr.,jacksja02,Michigan State,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2018,5,5,Trae Young,Trae Young,youngtr01,Oklahoma,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2018,6,6,Mo Bamba,Mo Bamba,bambamo01,Texas,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2018,7,7,Wendell Carter Jr.,Wendell Carter Jr.,cartewe01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2018,8,8,Collin Sexton,Collin Sexton,sextoco01,Alabama,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2018,9,9,Kevin Knox II,Kevin Knox,knoxke01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2018,11,11,Shai Gilgeous-Alexander,Shai Gilgeous-Alexander,gilgesh01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2018,14,14,Michael Porter Jr.,Michael Porter Jr.,portemi01,Missouri,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2018,15,15,Troy Brown Jr.,Troy Brown Jr.,browntr01,Oregon,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2018,16,16,Zhaire Smith,Zhaire Smith,smithzh01,Texas Tech,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2018,18,18,Lonnie Walker IV,Lonnie Walker IV,walkelo01,Miami,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2018,30,30,Omari Spellman,Omari Spellman,spellom01,Villanova,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2018,37,37,Gary Trent Jr.,Gary Trent Jr.,trentga02,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2018,41,41,Jarred Vanderbilt,Jarred Vanderbilt,vandeja01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2018,45,45,Hamidou Diallo,Hamidou Diallo,diallha01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2018,60,60,Kostas Antetokounmpo,Kostas Antetokounmpo,antetko01,Dayton,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2019,1,1,Zion Williamson,Zion Williamson,willizi01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2019,3,3,RJ Barrett,RJ Barrett,barrerj01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2019,5,5,Darius Garland,Darius Garland,garlada01,Vanderbilt,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2019,7,7,Coby White,Coby White,whiteco01,North Carolina,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2019,8,8,Jaxson Hayes,Jaxson Hayes,hayesja02,Texas,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2019,10,10,Cam Reddish,Cam Reddish,reddica01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2019,13,13,Tyler Herro,Tyler Herro,herroty01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2019,14,14,Romeo Langford,Romeo Langford,langfro01,Indiana,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2019,25,25,Nassir Little,Nassir Little,littlna01,North Carolina,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2019,29,29,Keldon Johnson,Keldon Johnson,johnske04,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2019,30,30,Kevin Porter Jr.,Kevin Porter Jr.,porteke02,USC,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2019,44,44,Bol Bol,Bol Bol,bolbo01,Oregon,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2019,46,46,Talen Horton-Tucker,Talen Horton-Tucker,hortota01,Iowa State,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2019,47,47,Ignas Brazdeikis,Ignas Brazdeikis,brazdig01,Michigan,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2020,1,1,Anthony Edwards,Anthony Edwards,edwaran01,Georgia,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2020,2,2,James Wiseman,James Wiseman,wisemja01,Memphis,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2020,4,4,Patrick Williams,Patrick Williams,willipa01,Florida State,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2020,5,5,Isaac Okoro,Isaac Okoro,okorois01,Auburn,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2020,6,6,Onyeka Okongwu,Onyeka Okongwu,okongon01,USC,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2020,15,15,Cole Anthony,Cole Anthony,anthoco01,North Carolina,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2020,16,16,Isaiah Stewart,Isaiah Stewart,stewais01,Washington,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2020,18,18,Josh Green,Josh Green,greenjo02,Arizona,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2020,20,20,Precious Achiuwa,Precious Achiuwa,achiupr01,Memphis,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2020,21,21,Tyrese Maxey,Tyrese Maxey,maxeyty01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2020,22,22,Zeke Nnaji,Zeke Nnaji,nnajize01,Arizona,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2020,28,28,Jaden McDaniels,Jaden McDaniels,mcdanja02,Washington,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2020,31,31,Tyrell Terry,Tyrell Terry,terryty01,Stanford,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2020,32,32,Vernon Carey Jr.,Vernon Carey Jr.,careyve01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2020,43,43,Jahmi'us Ramsey,Jahmi'us Ramsey,ramseja01,Texas Tech,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2020,48,48,Nico Mannion,Nico Mannion,mannini01,Arizona,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2020,54,54,Cassius Stanley,Cassius Stanley,stanlca01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2021,1,1,Cade Cunningham,Cade Cunningham,cunnica01,Oklahoma State,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2021,3,3,Evan Mobley,Evan Mobley,mobleev01,USC,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2021,4,4,Scottie Barnes,Scottie Barnes,barnesc01,Florida State,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2021,5,5,Jalen Suggs,Jalen Suggs,suggsja01,Gonzaga,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2021,10,10,Ziaire Williams,Ziaire Williams,willizi02,Stanford,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2021,12,12,Joshua Primo,Joshua Primo,primojo01,Alabama,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2021,14,14,Moses Moody,Moses Moody,moodymo01,Arkansas,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2021,20,20,Jalen Johnson,Jalen Johnson,johnsja05,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2021,21,21,Keon Johnson,Keon Johnson,johnske07,Tennessee,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2021,22,22,Isaiah Jackson,Isaiah Jackson,jacksis01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2021,24,24,Josh Christopher,Josh Christopher,chrisjo01,Arizona State,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2021,27,27,Cam Thomas,Cam Thomas,thomaca02,LSU,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2021,28,28,Jaden Springer,Jaden Springer,sprinja01,Tennessee,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2021,29,29,Day'Ron Sharpe,Day'Ron Sharpe,sharpda01,North Carolina,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2021,37,37,JT Thor,JT Thor,thorjt01,Auburn,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2021,43,43,Greg Brown,Greg Brown III,browngr01,Texas,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2021,48,48,Sharife Cooper,Sharife Cooper,coopesh01,Auburn,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2021,51,51,Brandon Boston Jr.,Brandon Boston Jr.,bostobr01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2022,1,1,Paolo Banchero,Paolo Banchero,banchpa01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2022,2,2,Chet Holmgren,Chet Holmgren,holmgch01,Gonzaga,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2022,3,3,Jabari Smith Jr.,Jabari Smith Jr.,smithja05,Auburn,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2022,7,7,Shaedon Sharpe,Shaedon Sharpe,sharpsh01,Kentucky,excluded,No college games
+fr,2022,9,9,Jeremy Sochan,Jeremy Sochan,sochaje01,Baylor,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2022,13,13,Jalen Duren,Jalen Duren,durenja01,Memphis,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2022,16,16,AJ Griffin,AJ Griffin,griffaj01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2022,20,20,Malaki Branham,Malaki Branham,branhma01,Ohio State,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2022,25,25,Blake Wesley,Blake Wesley,weslebl01,Notre Dame,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2022,28,28,Patrick Baldwin Jr.,Patrick Baldwin Jr.,baldwpa01,Milwaukee,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2022,29,29,TyTy Washington Jr.,TyTy Washington Jr.,washity02,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2022,30,30,Peyton Watson,Peyton Watson,watsope01,UCLA,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2022,32,32,Caleb Houstan,Caleb Houstan,houstca01,Michigan,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2022,35,35,Max Christie,Max Christie,chrisma02,Michigan State,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2022,38,38,Kennedy Chandler,Kennedy Chandler,chandke01,Tennessee,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2022,40,40,Bryce McGowens,Bryce McGowens,mcgowbr01,Nebraska,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2022,42,42,Trevor Keels,Trevor Keels,keelstr01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2022,43,43,Moussa Diabaté,Moussa Diabaté,diabamo01,Michigan,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2022,45,45,Josh Minott,Josh Minott,minotjo01,Memphis,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2022,48,48,Kendall Brown,Kendall Brown,brownke03,Baylor,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2022,53,53,JD Davison,JD Davison,davisjd01,Alabama,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2023,2,2,Brandon Miller,Brandon Miller,millebr02,Alabama,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2023,6,6,Anthony Black,Anthony Black,blackan01,Arkansas,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2023,8,8,Jarace Walker,Jarace Walker,walkeja02,Houston,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2023,9,9,Taylor Hendricks,Taylor Hendricks,hendrta01,UCF,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2023,10,10,Cason Wallace,Cason Wallace,wallaca01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2023,11,11,Jett Howard,Jett Howard,howarje01,Michigan,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2023,12,12,Dereck Lively II,Dereck Lively II,livelde01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2023,13,13,Gradey Dick,Gradey Dick,dickgr01,Kansas,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2023,16,16,Keyonte George,Keyonte George,georgke01,Baylor,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2023,17,17,Jalen Hood-Schifino,Jalen Hood-Schifino,hoodsja01,Indiana,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2023,20,20,Cam Whitmore,Cam Whitmore,whitmca01,Villanova,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2023,21,21,Noah Clowney,Noah Clowney,clownno01,Alabama,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2023,22,22,Dariq Whitehead,Dariq Whitehead,whiteda01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2023,27,27,Nick Smith Jr.,Nick Smith Jr.,smithni01,Arkansas,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2023,28,28,Brice Sensabaugh,Brice Sensabaugh,sensabr01,Ohio State,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2023,35,35,Julian Phillips,Julian Phillips,phillju01,Tennessee,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2023,38,38,Jordan Walsh,Jordan Walsh,walshjo01,Arkansas,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2023,41,41,Amari Bailey,Amari Bailey,baileam01,UCLA,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2023,45,45,GG Jackson,GG Jackson II,jacksgg01,South Carolina,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2023,58,58,Chris Livingston,Chris Livingston,livinch01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2024,3,3,Reed Sheppard,Reed Sheppard,sheppre01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2024,4,4,Stephon Castle,Stephon Castle,castlst01,UConn,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2024,8,8,Rob Dillingham,Rob Dillingham,dilliro01,Kentucky,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2024,10,10,Cody Williams,Cody Williams,willico04,Colorado,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2024,14,14,Bub Carrington,Bub Carrington,carrica01,Pittsburgh,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2024,16,16,Jared McCain,Jared McCain,mccaija01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2024,19,19,Ja'Kobe Walter,Ja'Kobe Walter,walteja01,Baylor,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2024,21,21,Yves Missi,Yves Missi,missiyv01,Baylor,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2024,24,24,Kyshawn George,Kyshawn George,georgky01,Miami (FL),retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2024,29,29,Isaiah Collier,Isaiah Collier,colliis01,USC,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2024,35,35,Johnny Furphy,Johnny Furphy,furphjo01,Kansas,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2024,46,46,Cameron Christie,Cam Christie,chrisca02,Minnesota,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2024,55,55,Bronny James,Bronny James,jamesbr02,USC,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2025,1,1,Cooper Flagg,Cooper Flagg,flaggco01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2025,2,2,Dylan Harper,Dylan Harper,harpedy01,Rutgers,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2025,3,3,V.J. Edgecombe,VJ Edgecombe,edgecvj01,Baylor,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2025,4,4,Kon Knueppel,Kon Knueppel,knuepko01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2025,5,5,Ace Bailey,Ace Bailey,baileac01,Rutgers,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2025,6,6,Tre Johnson,Tre Johnson,johnstr03,Texas,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2025,7,7,Jeremiah Fears,Jeremiah Fears,fearsje01,Oklahoma,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2025,8,8,Egor Demin,Egor Demin,demineg01,BYU,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2025,10,10,Khaman Maluach,Khaman Maluach,maluakh01,Duke,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2025,13,13,Derik Queen,Derik Queen,queende01,Maryland,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2025,14,14,Carter Bryant,Carter Bryant,bryanca01,Arizona,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2025,15,15,Thomas Sorber,Thomas Sorber,no_2025_15,Georgetown,retained_no_appearance,No NBA regular-season appearance by cutoff; independently checked
+fr,2025,20,20,Kasparas Jakucionis,Kasparas Jakucionis,jakucka01,Illinois,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2025,21,21,Will Riley,Will Riley,rileywi01,Illinois,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2025,22,22,Drake Powell,Drake Powell,poweldr01,North Carolina,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2025,23,23,Asa Newell,Asa Newell,newelas01,Georgia,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2025,25,25,Jase Richardson,Jase Richardson,richaja02,Michigan State,retained_verified,Verified against independent eligibility record; see audit CSVs
+fr,2025,29,29,Liam McNeeley,Liam McNeeley,mcneeli01,UConn,retained_verified,Verified against independent eligibility record; see audit CSVs
