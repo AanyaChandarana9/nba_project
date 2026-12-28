@@ -35,4 +35,4 @@ Requires Python 3 with pandas, numpy, matplotlib and lifelines.
   Run: python3 revision_analysis.py . revision_results.json
 - extras.py: Fisher/Newcombe and cluster bootstrap for the five-season window.
 
-- Championship credit: build_dataset_bbref.py credits a title to a player's last regular-season team. The final draft_table.csv then removes seven credits for players who did not appear in the playoffs (Glover 2005, D. Wright 2006, Curry 2012, Richardson 2019, Bradley 2020, K. Antetokounmpo 2020, Davison 2024). Use draft_table.csv as supplied for the paper's numbers. Rebuilding from scratch restores those seven credits.
+- Championship credit: build_dataset_bbref.py credits a title to a player's last regular-season team. The final draft_table.csv then removes eight credits for players who did not appear in the playoffs (Glover 2005, D. Wright 2006, Curry 2012, Looney 2017, Richardson 2019, Bradley 2020, K. Antetokounmpo 2020, Davison 2024). Use draft_table.csv as supplied for the paper's numbers. Rebuilding from scratch restores those seven credits.
