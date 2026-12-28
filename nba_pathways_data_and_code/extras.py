@@ -1,6 +1,9 @@
-import json, numpy as np, pandas as pd
+"""Five-season-window tests that count draftees who never played.
+Usage (run after revision_analysis.py): python3 extras.py <folder with the csv files> revision_results.json extras_results.json"""
+import sys, json, numpy as np, pandas as pd
 from scipy.stats import fisher_exact
-R=json.load(open('rev2.json'))
+DATA, REV, OUT = sys.argv[1], sys.argv[2], sys.argv[3]
+R=json.load(open(REV))
 def wilson(k,n,z=1.96):
     p=k/n; den=1+z*z/n; c=(p+z*z/(2*n))/den; h=z*np.sqrt(p*(1-p)/n+z*z/(4*n*n))/den; return c-h,c+h
 def newc(k1,n1,k2,n2):
@@ -17,7 +20,7 @@ def holm(p):
     return adj
 a=holm([x[2] for x in ps]); out['holm3']=[(s,n,round(p,4),round(float(q),3)) for (s,n,p),q in zip(ps,a)]; out['holm3_m']=len(ps)
 # cluster bootstrap for primary-window titles
-S=pd.read_csv('/tmp/claude-0/s/278030487604/scratchpad/v2/out2/player_seasons.csv'); D=pd.read_csv('/tmp/claude-0/s/278030487604/scratchpad/v2/out2/draft_table.csv')
+S=pd.read_csv(f'{DATA}/player_seasons.csv'); D=pd.read_csv(f'{DATA}/draft_table.csv')
 D=D[~((D['class']=='fr')&D.full_name.isin(["Mark Eaton","Phil Walker","Jason Richardson"]))]
 D=D.sort_values('SEASON').drop_duplicates('id',keep='last'); D=D[D.SEASON<=2021]
 rows=[]
@@ -48,4 +51,4 @@ def cb(a,b):
     return [float(a.t.mean()),float(b.t.mean()),float(a.t.mean()-b.t.mean()),*[float(x) for x in np.percentile(d,[2.5,97.5])]]
 H=W[W.cls=='hs']; F=W[W.cls=='fr']
 out['title_cluster_all']=cb(H,F); out['title_cluster_era']=cb(H,F[F.SEASON<=2005])
-print(n:=json.dumps(out,default=float,indent=0)); json.dump(out,open('extras.json','w'),default=float)
+print(n:=json.dumps(out,default=float,indent=0)); json.dump(out,open(OUT,'w'),default=float)
