@@ -4,16 +4,15 @@ wingfdo01,Dontonio Wingfield,fr,1994,37,Cincinnati,False,0,0,1994-95,1997-98,20.
 abdursh01,Shareef Abdur-Rahim,fr,1996,3,California,False,1,0,1996-97,2007-08,20.0,31.0,12,830,704.0,28882.0,15028
 marbust01,Stephon Marbury,fr,1996,4,Georgia Tech,False,2,0,1996-97,2008-09,19.0,31.0,13,846,816.0,31891.0,16297
 thomati01,Tim Thomas,fr,1997,7,Villanova,False,0,0,1997-98,2009-10,20.0,32.0,13,824,408.0,21336.0,9454
-jacksst02,Stephen Jackson,fr,1997,43,Butler CC,False,0,1,2000-01,2013-14,22.0,35.0,14,858,676.0,27398.0,12976
 hughela01,Larry Hughes,fr,1998,8,Saint Louis,False,0,0,1998-99,2011-12,20.0,33.0,13,727,509.0,22368.0,10242
 davisri01,Ricky Davis,fr,1998,21,Iowa,False,0,0,1998-99,2009-10,19.0,30.0,12,736,344.0,21927.0,9912
 maggeco01,Corey Maggette,fr,1999,13,Duke,False,0,0,1999-00,2012-13,20.0,33.0,14,827,478.0,23358.0,13198
+glovedi01,Dion Glover,fr,1999,20,Georgia Tech,False,0,0,1999-00,2004-05,21.0,26.0,6,294,105.0,6132.0,2407
 johnsde03,DerMarr Johnson,fr,2000,6,Cincinnati,False,0,0,2000-01,2007-08,20.0,27.0,7,344,136.0,5930.0,2121
 crawfja01,Jamal Crawford,fr,2000,8,Michigan,False,0,0,2000-01,2019-20,20.0,39.0,20,1327,433.0,38994.0,19419
 harvedo01,Donnell Harvey,fr,2000,22,Florida,False,0,0,2000-01,2004-05,20.0,24.0,5,205,39.0,3318.0,1150
 griffed01,Eddie Griffin,fr,2001,7,Seton Hall,False,0,0,2001-02,2006-07,19.0,24.0,5,303,117.0,6729.0,2171
 whitero02,Rodney White,fr,2001,9,Charlotte,False,0,0,2001-02,2004-05,21.0,24.0,4,218,21.0,3354.0,1540
-huntest01,Steven Hunter,fr,2001,15,DePaul,False,0,0,2001-02,2009-10,20.0,28.0,8,400,130.0,5993.0,1817
 randoza01,Zach Randolph,fr,2001,19,Michigan State,False,2,0,2001-02,2017-18,20.0,36.0,17,1116,883.0,34616.0,18578
 wallage01,Gerald Wallace,fr,2001,25,Alabama,False,1,0,2001-02,2014-15,19.0,32.0,14,832,611.0,24731.0,9933
 cookom01,Omar Cook,fr,2001,32,St. John's,False,0,0,2003-04,2004-05,22.0,23.0,2,22,0.0,213.0,37
@@ -47,7 +46,6 @@ hicksjj01,J.J. Hickson,fr,2008,19,NC State,False,0,0,2008-09,2015-16,20.0,27.0,8
 koufoko01,Kosta Koufos,fr,2008,23,Ohio State,False,0,0,2008-09,2018-19,19.0,29.0,11,686,228.0,11271.0,3913
 greendo01,Donté Greene,fr,2008,28,Syracuse,False,0,0,2008-09,2011-12,20.0,23.0,4,253,82.0,4259.0,1541
 jordade01,DeAndre Jordan,fr,2008,35,Texas A&M,True,1,1,2008-09,2025-26,20.0,37.0,18,1123,798.0,28066.0,9536
-walkebi01,Henry Walker,fr,2008,47,Kansas State,False,0,0,2008-09,2014-15,21.0,27.0,5,181,35.0,3016.0,1079
 evansty01,Tyreke Evans,fr,2009,4,Memphis,False,0,0,2009-10,2018-19,20.0,29.0,10,594,426.0,18242.0,9347
 derozde01,DeMar DeRozan,fr,2009,9,USC,True,6,0,2009-10,2025-26,20.0,36.0,17,1264,1252.0,43634.0,26711
 holidjr01,Jrue Holiday,fr,2009,17,UCLA,True,2,2,2009-10,2025-26,19.0,35.0,17,1090,1007.0,35719.0,17287
@@ -57,7 +55,7 @@ favorde01,Derrick Favors,fr,2010,3,Georgia Tech,False,0,0,2010-11,2021-22,19.0,3
 couside01,DeMarcus Cousins,fr,2010,5,Kentucky,False,4,0,2010-11,2021-22,20.0,31.0,11,654,561.0,19509.0,12802
 henryxa01,Xavier Henry,fr,2010,12,Kansas,False,0,0,2010-11,2014-15,19.0,23.0,5,185,23.0,2905.0,1050
 bledser01,Eric Bledsoe,fr,2010,18,Kentucky,False,0,0,2010-11,2021-22,21.0,32.0,12,756,568.0,21021.0,10348
-bradlav01,Avery Bradley,fr,2010,19,Texas,False,0,1,2010-11,2021-22,20.0,31.0,12,660,544.0,18151.0,7279
+bradlav01,Avery Bradley,fr,2010,19,Texas,False,0,0,2010-11,2021-22,20.0,31.0,12,660,544.0,18151.0,7279
 ortonda01,Daniel Orton,fr,2010,29,Kentucky,False,0,0,2011-12,2013-14,21.0,23.0,3,51,6.0,542.0,143
 whiteha01,Hassan Whiteside,fr,2010,33,Marshall,False,0,0,2010-11,2021-22,21.0,32.0,10,511,332.0,12645.0,6450
 stephla01,Lance Stephenson,fr,2010,40,Cincinnati,False,0,0,2010-11,2021-22,20.0,31.0,10,554,200.0,12680.0,4738
@@ -83,7 +81,6 @@ adamsst01,Steven Adams,fr,2013,12,Pittsburgh,True,0,0,2013-14,2025-26,20.0,32.0,
 muhamsh01,Shabazz Muhammad,fr,2013,14,UCLA,False,0,0,2013-14,2017-18,21.0,25.0,5,278,16.0,4772.0,2504
 goodwar01,Archie Goodwin,fr,2013,29,Kentucky,False,0,0,2013-14,2016-17,19.0,22.0,4,165,15.0,2396.0,1040
 jerregr01,Grant Jerrett,fr,2013,40,Arizona,False,0,0,2014-15,2014-15,21.0,21.0,1,8,0.0,51.0,16
-ledori01,Ricky Ledo,fr,2013,43,Providence,False,0,0,2013-14,2014-15,21.0,22.0,2,28,0.0,277.0,109
 wiggian01,Andrew Wiggins,fr,2014,1,Kansas,True,1,1,2014-15,2025-26,19.0,30.0,12,834,822.0,27950.0,15214
 parkeja01,Jabari Parker,fr,2014,2,Duke,False,0,0,2014-15,2021-22,19.0,26.0,8,310,190.0,8535.0,4380
 embiijo01,Joel Embiid,fr,2014,3,Kansas,True,7,0,2016-17,2025-26,22.0,31.0,10,490,490.0,15608.0,13544
@@ -113,7 +110,7 @@ murraja01,Jamal Murray,fr,2016,7,Kentucky,True,1,1,2016-17,2025-26,19.0,28.0,9,6
 chrisma01,Marquese Chriss,fr,2016,8,Washington,False,0,0,2016-17,2021-22,19.0,24.0,6,292,147.0,5338.0,2206
 ellenhe01,Henry Ellenson,fr,2016,18,Marquette,False,0,0,2016-17,2020-21,20.0,24.0,5,83,2.0,787.0,342
 beaslma01,Malik Beasley,fr,2016,19,Florida State,False,0,0,2016-17,2024-25,20.0,28.0,9,578,209.0,13739.0,6738
-richama01,Malachi Richardson,fr,2016,22,Syracuse,False,0,1,2016-17,2018-19,21.0,23.0,3,70,4.0,625.0,198
+richama01,Malachi Richardson,fr,2016,22,Syracuse,False,0,0,2016-17,2018-19,21.0,23.0,3,70,4.0,625.0,198
 labissk01,Skal Labissière,fr,2016,28,Kentucky,True,0,0,2016-17,2025-26,20.0,29.0,6,155,43.0,2645.0,1087
 murrade01,Dejounte Murray,fr,2016,29,Washington,True,1,0,2016-17,2025-26,20.0,29.0,9,517,446.0,15134.0,8037
 davisde01,Deyonta Davis,fr,2016,31,Michigan State,False,0,0,2016-17,2018-19,20.0,22.0,3,107,6.0,1299.0,454
@@ -155,7 +152,7 @@ spellom01,Omari Spellman,fr,2018,30,Villanova,False,0,0,2018-19,2019-20,21.0,22.
 trentga02,Gary Trent Jr.,fr,2018,37,Duke,True,0,0,2018-19,2025-26,20.0,27.0,8,480,231.0,13075.0,6227
 vandeja01,Jarred Vanderbilt,fr,2018,41,Kentucky,True,0,0,2018-19,2025-26,19.0,26.0,8,374,173.0,7303.0,2096
 diallha01,Hamidou Diallo,fr,2018,45,Kentucky,False,0,0,2018-19,2023-24,20.0,25.0,6,265,44.0,4918.0,2272
-antetko01,Kostas Antetokounmpo,fr,2018,60,Dayton,False,0,1,2018-19,2020-21,21.0,23.0,3,22,0.0,87.0,21
+antetko01,Kostas Antetokounmpo,fr,2018,60,Dayton,False,0,0,2018-19,2020-21,21.0,23.0,3,22,0.0,87.0,21
 willizi01,Zion Williamson,fr,2019,1,Duke,True,2,0,2019-20,2025-26,19.0,25.0,6,276,269.0,8555.0,6581
 barrerj01,RJ Barrett,fr,2019,3,Duke,True,0,0,2019-20,2025-26,19.0,25.0,7,444,443.0,14540.0,8391
 garlada01,Darius Garland,fr,2019,5,Vanderbilt,True,2,0,2019-20,2025-26,20.0,26.0,7,427,421.0,14037.0,8049
@@ -208,7 +205,6 @@ bostobr01,Brandon Boston Jr.,fr,2021,51,Kentucky,False,0,0,2021-22,2024-25,20.0,
 banchpa01,Paolo Banchero,fr,2022,1,Duke,True,1,0,2022-23,2025-26,20.0,23.0,4,270,270.0,9313.0,6031
 holmgch01,Chet Holmgren,fr,2022,2,Gonzaga,True,1,1,2023-24,2025-26,21.0,23.0,3,183,183.0,5287.0,3017
 smithja05,Jabari Smith Jr.,fr,2022,3,Auburn,True,0,0,2022-23,2025-26,19.0,22.0,4,289,271.0,9296.0,3967
-sharpsh01,Shaedon Sharpe,fr,2022,7,Kentucky,True,0,0,2022-23,2025-26,19.0,22.0,4,234,134.0,6561.0,3676
 sochaje01,Jeremy Sochan,fr,2022,9,Baylor,True,0,1,2022-23,2025-26,19.0,22.0,4,228,149.0,5484.0,2250
 durenja01,Jalen Duren,fr,2022,13,Memphis,True,1,0,2022-23,2025-26,19.0,22.0,4,276,239.0,7457.0,3736
 griffaj01,AJ Griffin,fr,2022,16,Duke,False,0,0,2022-23,2023-24,19.0,20.0,2,92,12.0,1572.0,687
@@ -225,7 +221,7 @@ keelstr01,Trevor Keels,fr,2022,42,Duke,True,0,0,2022-23,2025-26,19.0,22.0,2,11,0
 diabamo01,Moussa Diabaté,fr,2022,43,Michigan,True,0,0,2022-23,2025-26,21.0,24.0,4,177,56.0,3399.0,1066
 minotjo01,Josh Minott,fr,2022,45,Memphis,True,0,0,2022-23,2025-26,20.0,23.0,4,142,11.0,1297.0,579
 brownke03,Kendall Brown,fr,2022,48,Baylor,False,0,0,2022-23,2023-24,19.0,20.0,2,21,0.0,103.0,30
-davisjd01,JD Davison,fr,2022,53,Alabama,True,0,1,2022-23,2025-26,20.0,23.0,4,64,0.0,416.0,137
+davisjd01,JD Davison,fr,2022,53,Alabama,True,0,0,2022-23,2025-26,20.0,23.0,4,64,0.0,416.0,137
 millebr02,Brandon Miller,fr,2023,2,Alabama,True,0,0,2023-24,2025-26,21.0,23.0,3,166,160.0,5275.0,3158
 blackan01,Anthony Black,fr,2023,6,Arkansas,True,0,0,2023-24,2025-26,20.0,22.0,3,211,83.0,4961.0,2011
 walkeja02,Jarace Walker,fr,2023,8,Houston,True,0,0,2023-24,2025-26,20.0,22.0,3,184,46.0,3480.0,1465
@@ -289,7 +285,7 @@ milesda01,Darius Miles,hs,2000,3,East St. Louis High School,False,0,0,2000-01,20
 stevede01,DeShawn Stevenson,hs,2000,23,Washington Union High School,False,0,1,2000-01,2012-13,19.0,31.0,13,824,542.0,18396.0,5930
 brownkw01,Kwame Brown,hs,2001,1,Glynn Academy,False,0,0,2001-02,2012-13,19.0,30.0,12,607,281.0,13389.0,4035
 chandty01,Tyson Chandler,hs,2001,2,Dominguez High School,False,1,1,2001-02,2019-20,19.0,37.0,19,1160,886.0,31617.0,9509
-curryed01,Eddy Curry,hs,2001,4,Thornwood High School,False,0,1,2001-02,2012-13,19.0,30.0,11,527,411.0,13109.0,6820
+curryed01,Eddy Curry,hs,2001,4,Thornwood High School,False,0,0,2001-02,2012-13,19.0,30.0,11,527,411.0,13109.0,6820
 diopde01,DeSagana Diop,hs,2001,8,Oak Hill Academy,False,0,0,2001-02,2012-13,20.0,31.0,12,601,93.0,8403.0,1185
 stoudam01,Amar'e Stoudemire,hs,2002,9,Cypress Creek High School,False,6,0,2002-03,2015-16,20.0,33.0,14,846,696.0,26254.0,15994
 jamesle01,LeBron James,hs,2003,1,St. Vincent-St. Mary High School,True,22,4,2003-04,2025-26,19.0,41.0,23,1622,1620.0,61030.0,43440
@@ -304,7 +300,7 @@ telfase01,Sebastian Telfair,hs,2004,13,Abraham Lincoln High School,False,0,0,200
 jeffeal01,Al Jefferson,hs,2004,15,Prentiss High School,False,0,0,2004-05,2017-18,20.0,33.0,14,915,651.0,26299.0,14343
 smithjo03,Josh Smith,hs,2004,17,Oak Hill Academy,False,0,0,2004-05,2017-18,19.0,32.0,13,894,772.0,29000.0,12996
 smithjr01,J.R. Smith,hs,2004,18,Saint Benedict's Preparatory School,False,0,2,2004-05,2019-20,19.0,34.0,16,977,395.0,26275.0,12148
-wrighdo01,Dorell Wright,hs,2004,19,South Kent Preparatory School,False,0,1,2004-05,2014-15,19.0,29.0,11,549,222.0,12280.0,4597
+wrighdo01,Dorell Wright,hs,2004,19,South Kent Preparatory School,False,0,0,2004-05,2014-15,19.0,29.0,11,549,222.0,12280.0,4597
 webstma02,Martell Webster,hs,2005,6,Seattle Preparatory School,False,0,0,2005-06,2014-15,19.0,28.0,10,580,266.0,13914.0,5056
 bynuman01,Andrew Bynum,hs,2005,10,St. Joseph High School,False,1,2,2005-06,2013-14,18.0,26.0,8,418,319.0,10690.0,4822
 greenge01,Gerald Green,hs,2005,18,Gulf Shores Academy,False,0,0,2005-06,2018-19,20.0,33.0,12,658,118.0,13026.0,6412

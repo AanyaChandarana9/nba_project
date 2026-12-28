@@ -4,7 +4,6 @@ season,pick,player,school,source
 1996,3,Shareef Abdur-Rahim,California,Wikipedia 1996 NBA draft
 1996,4,Stephon Marbury,Georgia Tech,Wikipedia 1996 NBA draft
 1997,7,Tim Thomas,Villanova,Wikipedia 1997 NBA draft
-1997,42,Stephen Jackson,Butler CC,Wikipedia 1997 NBA draft
 1998,8,Larry Hughes,Saint Louis,Wikipedia 1998 NBA draft
 1998,21,Ricky Davis,Iowa,Wikipedia 1998 NBA draft
 1999,13,Corey Maggette,Duke,Wikipedia 1999 NBA draft
@@ -13,7 +12,6 @@ season,pick,player,school,source
 2000,22,Donnell Harvey,Florida,Wikipedia 2000 NBA draft
 2001,7,Eddie Griffin,Seton Hall,Wikipedia 2001 NBA draft
 2001,9,Rodney White,Charlotte,Wikipedia 2001 NBA draft
-2001,15,Steven Hunter,DePaul,Wikipedia 2001 NBA draft
 2001,19,Zach Randolph,Michigan State,Wikipedia 2001 NBA draft
 2001,25,Gerald Wallace,Alabama,Wikipedia 2001 NBA draft
 2001,32,Omar Cook,St. John's,Wikipedia 2001 NBA draft
@@ -47,7 +45,6 @@ season,pick,player,school,source
 2008,23,Kosta Koufos,Ohio State,Wikipedia 2008 NBA draft
 2008,28,Donté Greene,Syracuse,Wikipedia 2008 NBA draft
 2008,35,DeAndre Jordan,Texas A&M,Wikipedia 2008 NBA draft
-2008,47,Bill Walker,Kansas State,Wikipedia 2008 NBA draft
 2009,4,Tyreke Evans,Memphis,Wikipedia 2009 NBA draft
 2009,9,DeMar DeRozan,USC,Wikipedia 2009 NBA draft
 2009,17,Jrue Holiday,UCLA,Wikipedia 2009 NBA draft
@@ -84,7 +81,6 @@ season,pick,player,school,source
 2013,14,Shabazz Muhammad,UCLA,Wikipedia 2013 NBA draft
 2013,29,Archie Goodwin,Kentucky,Wikipedia 2013 NBA draft
 2013,40,Grant Jerrett,Arizona,Wikipedia 2013 NBA draft
-2013,43,Ricky Ledo,Providence,Wikipedia 2013 NBA draft
 2014,1,Andrew Wiggins,Kansas,Wikipedia 2014 NBA draft
 2014,2,Jabari Parker,Duke,Wikipedia 2014 NBA draft
 2014,3,Joel Embiid,Kansas,Wikipedia 2014 NBA draft
@@ -209,7 +205,6 @@ season,pick,player,school,source
 2022,1,Paolo Banchero,Duke,Wikipedia 2022 NBA draft
 2022,2,Chet Holmgren,Gonzaga,Wikipedia 2022 NBA draft
 2022,3,Jabari Smith Jr.,Auburn,Wikipedia 2022 NBA draft
-2022,7,Shaedon Sharpe,Kentucky,Wikipedia 2022 NBA draft
 2022,9,Jeremy Sochan,Baylor,Wikipedia 2022 NBA draft
 2022,13,Jalen Duren,Memphis,Wikipedia 2022 NBA draft
 2022,16,AJ Griffin,Duke,Wikipedia 2022 NBA draft
@@ -278,3 +273,4 @@ season,pick,player,school,source
 2025,23,Asa Newell,Georgia,RealGM 2025 NBA Draft Recap
 2025,25,Jase Richardson,Michigan State,RealGM 2025 NBA Draft Recap
 2025,29,Liam McNeeley,UConn,RealGM 2025 NBA Draft Recap
+1999,20,Dion Glover,Georgia Tech,"Added after eligibility audit (one college season with games, 1997-98)"
